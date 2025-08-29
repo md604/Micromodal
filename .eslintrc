@@ -1,5 +1,6 @@
 {
   "extends": "standard",
+  "parserOptions": { "ecmaVersion": "latest" },
   "rules": {
     "template-curly-spacing": [
       "error",

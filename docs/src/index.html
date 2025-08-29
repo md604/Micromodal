@@ -132,6 +132,68 @@
           </div>
         </div>
 
+        <div class="bg-washed-green tc">
+          <div class="mv5 dib">
+
+            <button class="f6 grow no-underline br2 ph4 pv3 dib white bg-dark-green bn" data-custom-open="test-modal-1"
+              role="button">
+              Test Demo Modal 1
+            </button>
+            <button class="f6 grow no-underline br2 ph4 pv3 dib white bg-dark-green bn" data-custom-open="test-modal-2"
+              role="button">
+              Test Demo Modal 2
+            </button>
+
+          </div>
+        </div>
+        <div>
+          <div class="modal micromodal-slide" id="test-modal-1" aria-hidden="true">
+            <div class="modal__overlay" tabindex="-1" data-micromodal-close>
+              <div class="modal__container" role="dialog" aria-modal="true" aria-labelledby="modal-1-title">
+                <header class="modal__header">
+                  <h2 class="modal__title" id="modal-1-title">
+                    Micromodal Number 1
+                  </h2>
+                  <button class="modal__close" aria-label="Close modal" data-micromodal-close></button>
+                </header>
+                <main class="modal__content" id="modal-1-content">
+                  <p>
+                    Modal # 1 content
+                  </p>
+                </main>
+                <footer class="modal__footer">
+                  <button class="modal__btn modal__btn-primary">Continue</button>
+                  <button class="modal__btn" data-micromodal-close aria-label="Close this dialog window">Close</button>
+                  <button id="test-close-1">Close #1</button>
+                </footer>
+              </div>
+            </div>
+          </div>
+          
+          <div class="modal micromodal-slide" id="test-modal-2" aria-hidden="true">
+            <div class="modal__overlay" tabindex="-1" data-micromodal-close>
+              <div class="modal__container" role="dialog" aria-modal="true" aria-labelledby="modal-2-title">
+                <header class="modal__header">
+                  <h2 class="modal__title" id="modal-2-title">
+                    Micromodal Number 2
+                  </h2>
+                  <button class="modal__close" aria-label="Close modal" data-micromodal-close></button>
+                </header>
+                <main class="modal__content" id="modal-2-content">
+                  <p>
+                    Modal # 2 content
+                  </p>
+                </main>
+                <footer class="modal__footer">
+                  <button class="modal__btn modal__btn-primary">Continue</button>
+                  <button class="modal__btn" data-micromodal-close aria-label="Close this dialog window">Close</button>
+                  <button id="test-close-2">Close #2</button>
+                </footer>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <p class="lh-copy mv4 black-80">
           Following are some of the interactions handled by the library:-
         </p>

@@ -8,6 +8,18 @@ MicroModal.init({
   awaitCloseAnimation: true
 })
 
+// test a bug
+
+document.getElementById( 'test-close-1' ).addEventListener( 'click', function() {
+	MicroModal.close( 'test-modal-1' );
+} );
+
+document.getElementById( 'test-close-2' ).addEventListener( 'click', function() {
+	MicroModal.close( 'test-modal-2' );
+} );
+
+// end bug test 
+
 // Programmatically show modal
 document.querySelector('.js-modal-trigger').addEventListener('click', function (event) {
   MicroModal.show('modal-2', {
